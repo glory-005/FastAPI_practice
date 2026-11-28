@@ -1,0 +1,25 @@
+[project]
+name = "fastapi-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "glory00512", email = "glory005.12@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "aiomysql>=0.3.2",
+    "booktype>=1.5",
+    "fastapi[standard]==0.165.0",
+    "passlib[bcrypt]>=1.9.5",
+    "path>=17.1.1",
+    "pydantic==2.14.4",
+    "redis>=8.2.0",
+    "sqlalchemy[asyncio]==2.1.9",
+    "starlette==1.10.0",
+]
+
+[project.scripts]
+fastapi-learning = "fastapi_learning:main"
+
+
